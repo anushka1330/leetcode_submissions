@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/anushka1330/leetcode_submissions/tree/master/0100-same-tree) |
+| [0872-leaf-similar-trees](https://github.com/anushka1330/leetcode_submissions/tree/master/0872-leaf-similar-trees) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/anushka1330/leetcode_submissions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/anushka1330/leetcode_submissions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/anushka1330/leetcode_submissions/tree/master/1267-count-servers-that-communicate) |
@@ -584,6 +585,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0100-same-tree](https://github.com/anushka1330/leetcode_submissions/tree/master/0100-same-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/anushka1330/leetcode_submissions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0872-leaf-similar-trees](https://github.com/anushka1330/leetcode_submissions/tree/master/0872-leaf-similar-trees) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/anushka1330/leetcode_submissions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/anushka1330/leetcode_submissions/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/anushka1330/leetcode_submissions/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -593,6 +595,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0100-same-tree](https://github.com/anushka1330/leetcode_submissions/tree/master/0100-same-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/anushka1330/leetcode_submissions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0872-leaf-similar-trees](https://github.com/anushka1330/leetcode_submissions/tree/master/0872-leaf-similar-trees) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/anushka1330/leetcode_submissions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/anushka1330/leetcode_submissions/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Divide and Conquer
