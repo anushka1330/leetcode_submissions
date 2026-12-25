@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/anushka1330/leetcode_submissions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/anushka1330/leetcode_submissions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/anushka1330/leetcode_submissions/tree/master/0486-predict-the-winner) |
+| [0672-bulb-switcher-ii](https://github.com/anushka1330/leetcode_submissions/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/anushka1330/leetcode_submissions/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/anushka1330/leetcode_submissions/tree/master/0877-stone-game) |
 | [1137-n-th-tribonacci-number](https://github.com/anushka1330/leetcode_submissions/tree/master/1137-n-th-tribonacci-number) |
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/anushka1330/leetcode_submissions/tree/master/0100-same-tree) |
+| [0672-bulb-switcher-ii](https://github.com/anushka1330/leetcode_submissions/tree/master/0672-bulb-switcher-ii) |
 | [0872-leaf-similar-trees](https://github.com/anushka1330/leetcode_submissions/tree/master/0872-leaf-similar-trees) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/anushka1330/leetcode_submissions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/anushka1330/leetcode_submissions/tree/master/1254-number-of-closed-islands) |
@@ -94,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/anushka1330/leetcode_submissions/tree/master/0100-same-tree) |
+| [0672-bulb-switcher-ii](https://github.com/anushka1330/leetcode_submissions/tree/master/0672-bulb-switcher-ii) |
 | [1096-brace-expansion-ii](https://github.com/anushka1330/leetcode_submissions/tree/master/1096-brace-expansion-ii) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/anushka1330/leetcode_submissions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/anushka1330/leetcode_submissions/tree/master/1254-number-of-closed-islands) |
@@ -581,6 +584,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0338-counting-bits](https://github.com/anushka1330/leetcode_submissions/tree/master/0338-counting-bits) |
 | [0401-binary-watch](https://github.com/anushka1330/leetcode_submissions/tree/master/0401-binary-watch) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/anushka1330/leetcode_submissions/tree/master/0405-convert-a-number-to-hexadecimal) |
+| [0672-bulb-switcher-ii](https://github.com/anushka1330/leetcode_submissions/tree/master/0672-bulb-switcher-ii) |
 | [1386-cinema-seat-allocation](https://github.com/anushka1330/leetcode_submissions/tree/master/1386-cinema-seat-allocation) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/anushka1330/leetcode_submissions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/anushka1330/leetcode_submissions/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
